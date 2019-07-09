@@ -22,5 +22,3 @@ npm i
 ```
 gatsby build && gatsby develop
 ```
-
-#### Read the instruction page for the next step
